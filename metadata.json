@@ -1,0 +1,6 @@
+{
+  "name": "SMART GAME",
+  "description": "Play More, Enjoy More! A colorful mobile-first cartoon gaming platform with 15+ original HTML5 Canvas games.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
